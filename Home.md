@@ -19,7 +19,7 @@ Welcome to the automotivesec wiki!
 
 ## Companies
 * Hak5
-* Greatscottgadgets (Maker of HackRF)
+* [Greatscottgadgets](https://github.com/aueb/automotivesec/wiki/Greatscottgadgets) (Maker of [HackRF](https://github.com/aueb/automotivesec/wiki/HackRF))
 
 # Hacks
 ## Automotive
