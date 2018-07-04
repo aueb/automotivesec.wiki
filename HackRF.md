@@ -14,10 +14,12 @@
 
 * Done something cool with HackRF? Post a link here! https://github.com/mossmann/hackrf/wiki/HackRF-Hacks
   • Jawbreaker/VFD spectrum analyzer (Jared Boone), see also the extended demo on Hak5 
-  • wireless microphones (Jared Boone)
+  • wireless microphones (Jared Boone) https://www.sharebrained.com/2013/06/15/wireless-microphones-and-hackrf/
   • LEGO car (Michael Ossmann)
   • automotive remote keyless entry systems (Mike Kershaw)
   • Sniffing GSM with HackRF (BinaryRF - Unavailable as of 19Nov2014: archived version)
   • Decoding Pocsag Pagers With The HackRF (BinaryRF - Unavailable as of 19Nov2014: archived version)
   • HackRF vs. Tesla Model S (Sam Edwards)
 
+# Forks
+* [Rad1o](https://github.com/aueb/automotivesec/wiki/Rad1o)
