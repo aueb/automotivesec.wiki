@@ -23,6 +23,9 @@ Welcome to the automotivesec wiki!
 * https://github.com/eds89/automotivesecuritytesting
  * https://github.com/carla-simulator/carla/releases/tag/0.7.1
 * https://github.com/JonZeolla/lab-AutomotiveSecurity (check!!)
+  * CAN Tutorials https://github.com/JonZeolla/lab-AutomotiveSecurity/tree/master/tutorials/beginner/read-only
+  * https://github.com/JonZeolla/Presentations
+  * Cutting Through the Buzz: Machine Learning & Artificial Intelligence https://github.com/JonZeolla/Presentations/tree/master/2017-10-20_TRISS
 
 ### Capture the flag
 * [RHme](RHme)
