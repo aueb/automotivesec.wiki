@@ -4,10 +4,9 @@ Welcome to the automotivesec wiki!
 
 ## Organisations
 
-* [Car Hacking Village](Car Hacking Village)
-* [ASRG Meetup Stuttgart](ASRG Meetup Stuttgart)
-[ASRG Meetup Stuttgart](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Stuttgart)
-* ASRG Meetup Detroit
+* [Car Hacking Village](https://github.com/aueb/automotivesec/wiki/Car-Hacking-Village)
+* [ASRG Meetup Stuttgart](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Stuttgart)
+* [ASRG Meetup Detroit]((https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Detroit)
 
 ## Events
 * GNU Radio Conference
