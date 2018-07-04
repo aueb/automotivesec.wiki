@@ -13,7 +13,7 @@
  * Past Presentations https://automotivecybersecurity.iqpc.com/downloads/past-presentation-packet?-ty-m
 * 15th Escar Europe https://www.escar.info/escar-europe.html
 * Black Hat Europe 2017, London, https://www.blackhat.com/eu-17/
-* 34C3 - Chaos Communication Congress,  December 27th – 30th, 2017see [34C3(34C3)]
+* 34C3 - Chaos Communication Congress,  December 27th – 30th, 2017 see [34C3](34C3)
 * TROOPERS 18, March 12th – 16th, 2018. Heidelberg, https://www.troopers.de/troopers18/agenda/
 
 ## Tool Overview
