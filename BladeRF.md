@@ -4,3 +4,7 @@
 * Full-duplex 28MHz channels
 * 16-bit DAC factory calibrated 38.4MHz +/-1ppm VCTCXO
 * USB 3.0
+
+## Ressource
+* https://github.com/Nuand/bladeRF
+* https://github.com/nuand/bladeRF/wiki
