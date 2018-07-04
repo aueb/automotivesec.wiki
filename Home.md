@@ -9,12 +9,13 @@ Welcome to the automotivesec wiki!
 * [ASRG Meetup Detroit](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Detroit)
 
 ## Events
-* GNU Radio Conference
+* [GNU Radio Conference](https://github.com/aueb/automotivesec/wiki/GNU-Radio-Conference)
 * Defcon
 * Usenix and related
 * CCC and related
 
 ### Capture the flag
+* [RHme](https://github.com/aueb/automotivesec/wiki/RHme)
 
 ## Companies
 * Hak5
@@ -22,20 +23,23 @@ Welcome to the automotivesec wiki!
 
 # Hacks
 ## Automotive
+
 ## Others
 
 # Tools
 ## Hardware
 ### SDR
-* [HackRF](HackRF)
-* [PlutoSDR](PlutoSDR)
+* [HackRF](https://github.com/aueb/automotivesec/wiki/HackRF)
+* [PlutoSDR](https://github.com/aueb/automotivesec/wiki/PlutoSDR)
+* Pineapple TETRA
+
 
 ### CAN Tools
 
 ## Software
 
-* [Gnuradio](Gnuradio)
-* [Wireshark](Wireshark)
+* [Gnuradio](https://github.com/aueb/automotivesec/wiki/Gnuradio)
+* [Wireshark](https://github.com/aueb/automotivesec/wiki/Wireshark)
 * RTL-sdr
 * Osmocom
 * rtl433
