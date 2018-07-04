@@ -42,7 +42,7 @@ Welcome to the automotivesec wiki!
 * [RTL-SDR](RTL-SDR)
 * [HackRF](HackRF)
 * [PlutoSDR](PlutoSDR)
-* Pineapple TETRA
+* [Pineapple TETRA](PineappleTetra)
 * [BladeRF](BladeRF)
 * [RedPitaya](RedPitaya)
 
