@@ -45,6 +45,7 @@ Welcome to the automotivesec wiki!
 # Hacks
 ## Automotive
 * [Valasek Miller Adventures in Automotive Networks and Control Units 2014](Adventures-in Automotive-Networks-and-Control-Units-2014)
+  * Adventures in Automotive Networks and Control Units 2014,  https://ioactive.com/pdfs/IOActive_Adventures_in_Automotive_Networks_and_Control_Units.pdf
 * http://illmatics.com/carhacking.html
 
 ## Others
