@@ -32,6 +32,8 @@ Welcome to the automotivesec wiki!
 * [HackRF](https://github.com/aueb/automotivesec/wiki/HackRF)
 * [PlutoSDR](https://github.com/aueb/automotivesec/wiki/PlutoSDR)
 * Pineapple TETRA
+* BladeRF
+* RedPitaya
 
 
 ### CAN Tools
