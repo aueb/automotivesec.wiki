@@ -4,6 +4,7 @@
 * Max. 20 million samples per second
 * 8-bit quadrature samples (8-bit I and 8-bit Q)
 * USB 2.0
+* Made by [Greatscottgadgets](Greatscottgadgets)
 ## Hardware
 * https://github.com/mossmann/hackrf/wiki/Hardware-Components
 ### Firmware
