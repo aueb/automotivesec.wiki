@@ -20,6 +20,9 @@ Welcome to the automotivesec wiki!
 * https://github.com/MoatazFarid/Automotive-IDPS
 * https://github.com/PhilippMundhenk/Security-Analysis-for-Automotive-Networks-SAAN-
 * https://github.com/Bachfischer/CAN-flow
+* https://github.com/thephphero/HackMyCar
+* Attack Traffic Generation(ATG) tool enable users to explore automotive CAN bus cyber-security rapidly 
+  * https://github.com/TianTianlove/ATG-python
 * https://github.com/eds89/automotivesecuritytesting
  * https://github.com/carla-simulator/carla/releases/tag/0.7.1
 * Jon Zeolla https://github.com/JonZeolla/lab-AutomotiveSecurity (check!!)
