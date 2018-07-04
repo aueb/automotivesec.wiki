@@ -1,5 +1,5 @@
 ## Description
-* SDR + FGPA based on [Analog Devices AD9363 HF-Agile-Transceiver](https://github.com/aueb/automotivesec/wiki/AD9363-HF-Agile-Transceiver) und [Xilinx® Zynq Z-7010 FPGA](https://github.com/aueb/automotivesec/wiki/Xilinx-Zynq-Z-7010-FPGA)
+* SDR + FGPA based on [Analog Devices AD9363 HF-Agile-Transceiver](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/wideband-transceivers-ic/ad9363.html) und [Xilinx® Zynq Z-7010 FPGA](https://github.com/aueb/automotivesec/wiki/Xilinx-Zynq-Z-7010-FPGA)
 ## Technical data
 
 ## Links
