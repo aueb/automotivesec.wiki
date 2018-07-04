@@ -1,3 +1,9 @@
+## Technical Data
+* Frequency Range: 1 MHz to 6 GHz
+* Half-duplex Transceiver
+* Max. 20 million samples per second
+* 8-bit quadrature samples (8-bit I and 8-bit Q)
+* USB 2.0
 ## Hardware
 * https://github.com/mossmann/hackrf/wiki/Hardware-Components
 ### Firmware
