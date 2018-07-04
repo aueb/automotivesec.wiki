@@ -3,3 +3,14 @@
 * Github https://github.com/AutomotiveSecurityResearchGroup 
 * Twitter https://twitter.com/__ASRG_
 * LinkedIn https://www.linkedin.com/company/automotive-security-research-group/
+
+## Meetups
+* ASRG-S 012 Karamba on 03.07.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/251657837/
+* ASRG-S 11 ASRG@Vector on 12.06.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/250512857/
+* ASRG-S 09 Automotive EE Architecture and AutoISAC on 17.04.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/249739653/
+* ASRG-S 08 MACsec, Hardening the Automotive Ethernet Security https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/248219092/
+* ASRG-S 07 Analysis this... Security Analysis https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/247291071/
+* ASRG-S CTF Planning: The Birth on 06.02.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/247291649/
+* ASRG-S 06 The New Year on 16.02.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/245729017/
+* ASRG-S 05 Automotive Networks on 05.12.17 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/244922795/
+* ASRG-S 04 Automotive Networks on 07.11.17 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/244746961/
