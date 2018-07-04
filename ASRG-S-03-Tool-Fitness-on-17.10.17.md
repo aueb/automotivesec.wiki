@@ -19,10 +19,11 @@
 ## Tool Overview
 * [HackRF](HackRF)
 * [BladeRF](BladeRF)
-* 
+* [Pineapple Tetra](Pineapple-Tetra)
+* [Ubertooth](Ubertooth)
 
 ## Presentation
-* Alissa Knight
+* Alissa Knight, https://www.alissaknight.com/blog
 
 ## Links
 * https://www.alissaknight.com/single-post/2017/11/04/The-Hitchhikers-Guide-To-Hacking-Connected-Cars-Methodology-and-Jump-Kit-Readiness
