@@ -6,6 +6,7 @@ Welcome to the automotivesec wiki!
 
 * [Car Hacking Village](Car Hacking Village)
 * [ASRG Meetup Stuttgart](ASRG Meetup Stuttgart)
+[ASRG Meetup Stuttgart](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Stuttgart)
 * ASRG Meetup Detroit
 
 ## Events
