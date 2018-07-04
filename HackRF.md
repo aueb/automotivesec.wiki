@@ -1,0 +1,23 @@
+## Hardware
+* https://github.com/mossmann/hackrf/wiki/Hardware-Components
+### Firmware
+* https://github.com/mossmann/hackrf/wiki/Firmware-Development-Setup
+
+## product
+* https://greatscottgadgets.com/hackrf/
+* https://github.com/mossmann/hackrf/wiki
+
+## Links 
+* https://www.ccc-mannheim.de/wiki/HackRF
+* https://www.heise.de/make/meldung/Angetestet-SDR-Frontend-HackRF-2427624.html
+* https://www.heise.de/newsticker/meldung/HackRF-Open-Source-Funkmodul-mit-grosser-Frequenzspanne-1928543.html
+
+* Done something cool with HackRF? Post a link here! https://github.com/mossmann/hackrf/wiki/HackRF-Hacks
+  • Jawbreaker/VFD spectrum analyzer (Jared Boone), see also the extended demo on Hak5 
+  • wireless microphones (Jared Boone)
+  • LEGO car (Michael Ossmann)
+  • automotive remote keyless entry systems (Mike Kershaw)
+  • Sniffing GSM with HackRF (BinaryRF - Unavailable as of 19Nov2014: archived version)
+  • Decoding Pocsag Pagers With The HackRF (BinaryRF - Unavailable as of 19Nov2014: archived version)
+  • HackRF vs. Tesla Model S (Sam Edwards)
+
