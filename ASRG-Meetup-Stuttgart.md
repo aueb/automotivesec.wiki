@@ -5,7 +5,7 @@
 * LinkedIn https://www.linkedin.com/company/automotive-security-research-group/
 
 ## Meetups
-* ASRG-S 012 Karamba on 03.07.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/251657837/
+* [ASRG-S 012 Karamba on 03.07.18](ASRG-S-012-Karamba-on-03.07.18) 
 * ASRG-S 11 ASRG@Vector on 12.06.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/250512857/
 * ASRG-S 09 Automotive EE Architecture and AutoISAC on 17.04.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/249739653/
 * ASRG-S 08 MACsec, Hardening the Automotive Ethernet Security https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/248219092/
