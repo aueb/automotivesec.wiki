@@ -19,7 +19,7 @@ Welcome to the automotivesec wiki!
 
 ## Companies
 * Hak5
-* Osmocom
+* Greatscottgadgets (Maker of HackRF)
 
 # Hacks
 ## Automotive
