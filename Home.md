@@ -43,6 +43,7 @@ Welcome to the automotivesec wiki!
 
 * [Gnuradio](https://github.com/aueb/automotivesec/wiki/Gnuradio)
 * [Wireshark](https://github.com/aueb/automotivesec/wiki/Wireshark)
+* [Gqrx](https://github.com/aueb/automotivesec/wiki/gqrx)
 * RTL-sdr
 * Osmocom
 * rtl433
