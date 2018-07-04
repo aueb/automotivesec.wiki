@@ -7,7 +7,7 @@ Welcome to the automotivesec wiki!
 * [Car Hacking Village](Car-Hacking-Village)
 * [ASRG Meetup Stuttgart](ASRG-Meetup-Stuttgart)
 * [ASRG Meetup Detroit](ASRG-Meetup-Detroit)
-* [OpenGarage](OpenGarage)
+* [OpenGarages](OpenGarages)
 
 ## Events
 * [GNU Radio Conference](GNU-Radio-Conference)
@@ -44,6 +44,7 @@ Welcome to the automotivesec wiki!
 
 # Hacks
 ## Automotive
+* http://illmatics.com/carhacking.html
 
 ## Others
 
