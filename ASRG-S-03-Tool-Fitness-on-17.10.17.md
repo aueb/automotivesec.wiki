@@ -4,7 +4,9 @@
 ## Agenda
 * We will take a look at some tools including [HackRF](HackRF), [BladeRF](BladeRF), [Ubertooth](Ubertooth), [NESDR](NESDR) and more ..
 ## News
-* Fastr https://fastr.org/
+* Fastr 
+  * https://fastr.org/
+  * https://fastr.org/fastr-resources/
 * https://www.heise.de/security/meldung/WPA2-Forscher-entdecken-Schwachstelle-in-WLAN-Verschluesselung-3862379.html
 
 ## Events
