@@ -1,5 +1,6 @@
 ## Hardware
 Tuner |Frequency range 
+--- | ---
 Elonics E4000 |52 - 2200 MHz with a gap from 1100 MHz to 1250 MHz (varies) 
 Rafael Micro R820T |24 - 1766 MHz 
 Rafael Micro R828D |24 - 1766 MHz 
