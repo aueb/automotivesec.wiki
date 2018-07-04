@@ -4,22 +4,32 @@ Welcome to the automotivesec wiki!
 
 ## Organisations
 
-* [Car Hacking Village](https://github.com/aueb/automotivesec/wiki/Car-Hacking-Village)
-* [ASRG Meetup Stuttgart](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Stuttgart)
-* [ASRG Meetup Detroit](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Detroit)
+* [Car Hacking Village](Car-Hacking-Village)
+* [ASRG Meetup Stuttgart](ASRG-Meetup-Stuttgart)
+* [ASRG Meetup Detroit](ASRG-Meetup-Detroit)
+* [OpenGarage](OpenGarage)
 
 ## Events
-* [GNU Radio Conference](https://github.com/aueb/automotivesec/wiki/GNU-Radio-Conference)
-* Defcon
-* Usenix and related
-* CCC and related
+* [GNU Radio Conference](GNU-Radio-Conference)
+* [Defcon](Defcon)
+* [Usenix and related](Usenix)
+* [CCC and related](C3x)
+
+## Repos TBD
+* https://github.com/ps1337/automotive-security-research
+* https://github.com/MoatazFarid/Automotive-IDPS
+* https://github.com/PhilippMundhenk/Security-Analysis-for-Automotive-Networks-SAAN-
+* https://github.com/Bachfischer/CAN-flow
+* https://github.com/eds89/automotivesecuritytesting
+ * https://github.com/carla-simulator/carla/releases/tag/0.7.1
+* https://github.com/JonZeolla/lab-AutomotiveSecurity (check!!)
 
 ### Capture the flag
-* [RHme](https://github.com/aueb/automotivesec/wiki/RHme)
+* [RHme](RHme)
 
 ## Companies
 * Hak5
-* [Greatscottgadgets](https://github.com/aueb/automotivesec/wiki/Greatscottgadgets) (Maker of [HackRF](https://github.com/aueb/automotivesec/wiki/HackRF))
+* [Greatscottgadgets](Greatscottgadgets) (Maker of [HackRF](HackRF))
 
 # Hacks
 ## Automotive
@@ -29,21 +39,21 @@ Welcome to the automotivesec wiki!
 # Tools
 ## Hardware
 ### SDR
-* [RTL-SDR](https://github.com/aueb/automotivesec/wiki/RTL-SDR)
-* [HackRF](https://github.com/aueb/automotivesec/wiki/HackRF)
-* [PlutoSDR](https://github.com/aueb/automotivesec/wiki/PlutoSDR)
+* [RTL-SDR](RTL-SDR)
+* [HackRF](HackRF)
+* [PlutoSDR](PlutoSDR)
 * Pineapple TETRA
-* BladeRF
-* [RedPitaya](https://github.com/aueb/automotivesec/wiki/RedPitaya)
+* [BladeRF](BladeRF)
+* [RedPitaya](RedPitaya)
 
 
 ### CAN Tools
 
 ## Software
 
-* [Gnuradio](https://github.com/aueb/automotivesec/wiki/Gnuradio)
-* [Wireshark](https://github.com/aueb/automotivesec/wiki/Wireshark)
-* [Gqrx](https://github.com/aueb/automotivesec/wiki/gqrx)
+* [Gnuradio](Gnuradio)
+* [Wireshark](Wireshark)
+* [Gqrx](gqrx)
 * RTL-sdr
 * Osmocom
 * rtl433
