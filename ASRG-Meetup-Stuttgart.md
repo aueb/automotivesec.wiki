@@ -14,4 +14,4 @@
 * ASRG-S 06 The New Year on 16.02.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/245729017/
 * ASRG-S 05 Automotive Networks on 05.12.17 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/244922795/
 * ASRG-S 04 Automotive Networks on 07.11.17 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/244746961/
-* [ASRG-S 03 Tool Fitness on 17.10.17]() https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/243629207/
+* [ASRG-S 03 Tool Fitness on 17.10.17]() 
