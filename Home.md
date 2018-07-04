@@ -29,6 +29,7 @@ Welcome to the automotivesec wiki!
 # Tools
 ## Hardware
 ### SDR
+* [RTL-SDR](https://github.com/aueb/automotivesec/wiki/RTL-SDR)
 * [HackRF](https://github.com/aueb/automotivesec/wiki/HackRF)
 * [PlutoSDR](https://github.com/aueb/automotivesec/wiki/PlutoSDR)
 * Pineapple TETRA
