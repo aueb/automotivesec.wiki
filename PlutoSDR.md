@@ -1,3 +1,5 @@
+## Description
+* SDR + FGPA based on [Analog Devices AD9363 HF-Agile-Transceiver](https://github.com/aueb/automotivesec/wiki/AD9363-HF-Agile-Transceiver) und [Xilinx® Zynq Z-7010 FPGA](https://github.com/aueb/automotivesec/wiki/Xilinx-Zynq-Z-7010-FPGA)
 ## Technical data
 
 ## Links
@@ -5,4 +7,4 @@
 * https://wiki.analog.com/university/tools/pluto
 * https://www.rtl-sdr.com/adalm-pluto-sdr-unboxing-and-initial-testing/
 * https://www.rtl-sdr.com/tag/plutosdr/
-* ADALM-Pluto SDR https://www.mikrocontroller.net/topic/433236
+* Forum (german) ADALM-Pluto SDR https://www.mikrocontroller.net/topic/433236
