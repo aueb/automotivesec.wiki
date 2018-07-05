@@ -8,6 +8,7 @@ Welcome to the automotivesec wiki!
 * [ASRG Meetup Stuttgart](ASRG-Meetup-Stuttgart)
 * [ASRG Meetup Detroit](ASRG-Meetup-Detroit)
 * [OpenGarages](OpenGarages)
+* [OpenGarages.de](OpenGarages.de)
 
 ## Events
 * [GNU Radio Conference](GNU-Radio-Conference)
