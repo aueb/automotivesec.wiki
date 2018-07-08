@@ -15,6 +15,7 @@ Die Dynamik der globalen Agrarmärkte hat sich in den letzten Jahren verstärkt 
 Die rasante Entwicklung in der Sensor- & Datenverarbeitungstechnik in Verbindung mit dem Internet ist dabei einer der Schlüssel der helfen kann den aktuellen Herausforderungen der Landwirtschaft zu begegnen. Dabei sind – ohne dass ein Großteil der Bevölkerung dies vermuten würde – gerade in der Landwirtschaft und dem landwirtschaftlichen kommunalen Dienstleistungssektor große Fortschritte in Arbeitsabläufen und Arbeitserledigungen vollzogen worden. Es darf dabei – gänzlich modern & smart von Landwirtschaft 4.0 gesprochen werden: Produktionsprozesse steuern sich selbst, Anhänger werden halbautomatisch mittels Bilderkennung beladen, Maschinen kommunizieren mittels Maschinen und Fahrzeuge steuern sich weitestgehend schon jetzt autonom.
 
 ## Links
-* https://events.ccc.de/congress/2017/Fahrplan/events/8961.html
-* Slides https://events.ccc.de/congress/2017/Fahrplan/system/event_attachments/attachments/000/003/420/original/0en_und_1en_auf_dem_Acker.pdf
-* Mail author connexion-streuobst@riseup.net
+* abstract: https://events.ccc.de/congress/2017/Fahrplan/events/8961.html
+* Video: https://media.ccc.de/v/34c3-8961-0en_1en_auf_dem_acker
+* Slides: https://events.ccc.de/congress/2017/Fahrplan/system/event_attachments/attachments/000/003/420/original/0en_und_1en_auf_dem_Acker.pdf
+* Mail author: connexion-streuobst@riseup.net
