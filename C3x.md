@@ -1,0 +1,11 @@
+# CCC events
+* https://media.ccc.de
+
+## C3 conferences
+
+### 34C3 2017
+* [34C3 8961 lecture: 0en & 1en auf dem Acker](34C3_8961_lecture_0en_1en_auf_dem_Acker)
+
+## C3Camp
+
+## Easterhack 
