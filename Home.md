@@ -48,6 +48,9 @@ Welcome to the automotivesec wiki!
 * [Valasek Miller Adventures in Automotive Networks and Control Units 2014](Adventures-in Automotive-Networks-and-Control-Units-2014)
   * Adventures in Automotive Networks and Control Units 2014,  https://ioactive.com/pdfs/IOActive_Adventures_in_Automotive_Networks_and_Control_Units.pdf
 * http://illmatics.com/carhacking.html
+* Playing with the [HackRF](HackRF) - Keyfobs
+    * http://blog.kismetwireless.net/2013/08/playing-with-hackrf-keyfobs.html
+    * http://blog.kismetwireless.net/2013/08/hackrf-pt-2-gnuradio-companion-and.html
 
 ## Others
 [Tools](Tools)
