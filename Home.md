@@ -66,6 +66,10 @@ Welcome to the automotivesec wiki!
 
 ### GSM
 
+### GPS
+* Using a HackRF to Spoof GPS Navigation in Cars and Divert Drivers
+   * https://www.rtl-sdr.com/using-a-hackrf-to-spoof-gps-navigation-in-cars-and-divert-drivers/
+
 ## Others
 ### Drones
 * DJI UAV Drone ID 
