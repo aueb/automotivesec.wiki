@@ -67,5 +67,10 @@ Welcome to the automotivesec wiki!
 ### GSM
 
 ## Others
+### Drones
+* DJI UAV Drone ID 
+   * http://blog.kismetwireless.net/2017/
+   * Insights Into Drone Protocol Manipulation https://department13.com/insights-drone-protocol-manipulation/1025/
+ 
 
 # [Tools](Tools)
