@@ -38,9 +38,9 @@ Welcome to the automotivesec wiki!
 
 ## Capture the flag
 * [RHme](RHme)
-* [The Hague]
+* [The Hague](The Hague)
 ## Companies
-* Hak5
+* [Hak5](Hak5)
 * [Greatscottgadgets](Greatscottgadgets) (Maker of [HackRF](HackRF))
 
 # Hacks
@@ -69,7 +69,7 @@ Welcome to the automotivesec wiki!
 * [Gnuradio](Gnuradio)
 * [Wireshark](Wireshark)
 * [Gqrx](gqrx)
-* RTL-sdr
-* Osmocom
-* rtl433
+* [RTL-sdr](RTL-sdr)
+* [Osmocom](Osmocom)
+* [rtl433](rtl433)
 
