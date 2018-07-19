@@ -27,6 +27,8 @@
   • Sniffing GSM with HackRF (BinaryRF - Unavailable as of 19Nov2014: archived version)
   • Decoding Pocsag Pagers With The HackRF (BinaryRF - Unavailable as of 19Nov2014: archived version)
   • HackRF vs. Tesla Model S (Sam Edwards)
+* Rapid Radio Reversing, ToorCon 2015
+    * https://greatscottgadgets.com/2015/12-29-rapid-radio-reversing-toorcon-2015/
 
 # Forks
 * [Rad1o](https://github.com/aueb/automotivesec/wiki/Rad1o)
