@@ -7,7 +7,7 @@
 * at up to 61.44 Mega Samples per Second (MSPS) with a 20 MHz bandwidth
 ## Softwaresupport
 * [Gqrx](http://gqrx.dk/supported-hardware#plutosdr)
-* [Gnuradio](https://wiki.analog.com/resources/tools-software/linux-software/gnuradio)
+* [Gnuradio](Gnuradio) (https://wiki.analog.com/resources/tools-software/linux-software/gnuradio)
 ## Tutorials
 * Stupid Pluto Tricks Real world things you can do with a PlutoSDR 
 https://www.youtube.com/watch?v=TO4XhnWogi4
