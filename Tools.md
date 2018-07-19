@@ -18,6 +18,7 @@
 * [Osmocom](Osmocom)
 * [rtl433](rtl433)
 * [Baudline](Baudline)
+* [rfcat](rfcat)
 ### Networktools
 * [Kismet](Kismet)
 * [Wireshark](Wireshark)
