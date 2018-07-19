@@ -1,3 +1,3 @@
 ## Ressources
 
-* [Gnuradio Conference](Gnuradio Conference)
+* [Gnuradio Conference](GnuradioConference)
