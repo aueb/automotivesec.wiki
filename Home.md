@@ -51,6 +51,14 @@ Welcome to the automotivesec wiki!
 * Playing with the [HackRF](HackRF) - Keyfobs
     * http://blog.kismetwireless.net/2013/08/playing-with-hackrf-keyfobs.html
     * http://blog.kismetwireless.net/2013/08/hackrf-pt-2-gnuradio-companion-and.html
+## Standard Networks
+### Wifi
+* WPA2 Key Reinstallation Attacks
+   * https://www.krackattacks.com/
 
+### Bluetooth
+
+### GSM
 ## Others
-[Tools](Tools)
+
+# [Tools](Tools)
