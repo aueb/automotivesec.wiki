@@ -2,10 +2,16 @@
 * Frequency Range: 1 MHz to 6 GHz
 * Half-duplex Transceiver
 * Max. 20 million samples per second
+* Maximum transmitting power: 10dbm
+* 64QAM transmitting EVM: 1.5%
 * 8-bit quadrature samples (8-bit I and 8-bit Q)
 * USB 2.0
 * Made by [Greatscottgadgets](Greatscottgadgets)
 ## Hardware
+* Mixer RFFC5072: 80MHz-4200MHz
+* Wireless bandwidth RF transceiver MAX2837: 2.3Ghz-2.7Ghz
+* Processor LPC4330: Main frequency 204MHz
+* Amplifier MGA-81563: 0.1-6Ghz, 3V, 14dbm
 * https://github.com/mossmann/hackrf/wiki/Hardware-Components
 ### Firmware
 * https://github.com/mossmann/hackrf/wiki/Firmware-Development-Setup
