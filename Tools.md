@@ -2,6 +2,7 @@
 ### SDR
 * [RTL-SDR](RTL-SDR)
 * [HackRF](HackRF)
+  * [rad1o](rad1o)
 * [PlutoSDR](PlutoSDR)
 * [Pineapple TETRA](Pineapple-Tetra)
 * [BladeRF](BladeRF)
