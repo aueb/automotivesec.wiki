@@ -1,0 +1,6 @@
+# Car Hacking - Back to the future 1970’s style. 
+* Dan Smith 
+
+A brief overview of one hackers journey taking the best of modern automotive technology and retrofitting it all into a car from the same era as the Intel 4004. Taking a 1974 Ford Escort Mk1 with minimal functionality and bolting on electronic fuel injection, turbochargers, digital instrument clusters, CAN-bus networks, Raspberry Pis and ultimately the ‘cloud’. Touching on multiple engineering disciplines; automotive engineering, EE, CS, cyber security, and product design. All In the effort of chasing efficiency, fuelled by tenacious curiosity.
+
+* https://media.ccc.de/v/emf2016-209-car-hacking-back-to-the-future-1970-s-style
