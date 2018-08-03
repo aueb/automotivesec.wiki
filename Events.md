@@ -6,3 +6,5 @@
 ## CCC
 ## Other
 * [Gnuradio Conference](GnuradioConference)
+* [emfcamp16 Car Hacking - Back to the future 1970s style](emfcamp16 Car Hacking - Back to the future 1970s style) @ [EMFCamp 2016](EMFCamp2016)
+* 
