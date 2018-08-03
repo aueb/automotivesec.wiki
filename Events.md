@@ -4,6 +4,7 @@
 ## Defcon
 
 ## CCC
+* [32c3 rad1o++ half a year later ](32c3_rad1o++_half_a_year_later)
 ## Other
 * [Gnuradio Conference](GnuradioConference)
 * [emfcamp16 Car Hacking - Back to the future 1970s style](emfcamp16_Car_Hacking_Back_to_the_future-1970s_style) @ [EMFCamp 2016](EMFCamp2016)
