@@ -63,6 +63,9 @@ Welcome to the automotivesec wiki!
    * https://www.krackattacks.com/
 * WifiPhisher – Used for Hacking WPA/WPA2 Security 
   * https://latesthackingnews.com/2015/01/05/wifiphisher-new-method-hacking-wpawpa2-security/
+* New attack on WPA/WPA2 using PMKID 
+  * https://hashcat.net/forum/thread-7717.html
+
 
 ### Bluetooth
 
@@ -71,6 +74,9 @@ Welcome to the automotivesec wiki!
 ### GPS
 * Using a HackRF to Spoof GPS Navigation in Cars and Divert Drivers
    * https://www.rtl-sdr.com/using-a-hackrf-to-spoof-gps-navigation-in-cars-and-divert-drivers/
+* "All Your GPS Are Belong To Us:Towards Stealthy Manipulation of Road Navigation Systems
+  * https://twitter.com/sparkfun/status/1025065578166452224?s=12
+  * original Paper https://people.cs.vt.edu/gangwang/sec18-gps.pdf
 
 ## Others
 ### Drones
