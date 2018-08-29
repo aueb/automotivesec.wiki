@@ -26,3 +26,4 @@ https://www.youtube.com/watch?v=rMhMhz0pwD8
 * https://www.rtl-sdr.com/adalm-pluto-sdr-unboxing-and-initial-testing/
 * https://www.rtl-sdr.com/tag/plutosdr/
 * Forum (german) ADALM-Pluto SDR https://www.mikrocontroller.net/topic/433236
+* https://hackaday.com/2018/08/11/signal-generator-uses-fpga/
