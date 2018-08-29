@@ -5,6 +5,7 @@
 * LinkedIn https://www.linkedin.com/company/automotive-security-research-group/
 
 ## Meetups
+* [ASRG-S 013 Tools Defcon on 28.08.18](ASRG-S-013-Tools-Defcon-on-28.08.18) 
 * [ASRG-S 012 Karamba on 03.07.18](ASRG-S-012-Karamba-on-03.07.18) 
 * [ASRG-S 11 ASRG@Vector on 12.06.18](ASRG-S-11-ASRG-at-Vector-on-12.06.18) 
 * ASRG-S 09 Automotive EE Architecture and AutoISAC on 17.04.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/249739653/
