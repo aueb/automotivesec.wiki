@@ -2,7 +2,7 @@
 * [ASRG S 03 Tool Fitness on 17.10.17](ASRG-S-03-Tool-Fitness-on-17.10.17)
 
 ## Defcon
-
+* [Defcon 26](Defcon26)
 ## CCC
 * [32c3 rad1o++ half a year later ](32c3_rad1o++_half_a_year_later)
 ## Other
