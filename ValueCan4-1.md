@@ -12,7 +12,7 @@ The ValueCAN 4-1 is fully isolated from the PC, and its isolation layer is self-
 The ValueCAN 4-1 can load real-time Function Block scripts Vehicle Spy Professional. These scripts then execute in real time with microsecond resolution. The scripts can be controlled and monitored with a PC application or operate in standalone mode.
 
 ## Chipset?
-*  MCP MCP2562FD PH
+*  MCP MCP2562FD PHY
 
 ## High-Level Protocols Supported
 The ValueCAN 4-1 is compatible with J1939, OBD2 on CAN, Keyword Protocol over CAN, UDS diagnostics, CCP/XCP, DeviceNet, and CANOpen. We offer cables for J1939 and automotive diagnostics on CAN.
