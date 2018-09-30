@@ -1,6 +1,6 @@
 # Car Hacking Village
 
-## Defcon 26 CHV Village
+## Badge Defcon 26 CHV Village
 * http://www.specsolns.com/defcon
 * http://www.specsolns.com/using-pawn.html
 * CAN Rework http://www.specsolns.com/dc2018-can.html
