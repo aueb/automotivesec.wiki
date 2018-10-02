@@ -1,6 +1,5 @@
 * http://tomu.im
-* https://github.com/im-tomu/tomu-quickstart/tree/
-master/opticspy
+* https://github.com/im-tomu/tomu-quickstart/tree/master/opticspy
 
 ## References
 * Defcon 25 See no evil, hear no evil: Hacking invisibly & silently with light & sound
