@@ -19,5 +19,8 @@
   * https://www.instructables.com/id/Simple-and-Cheap-Laser-Digital-Audio-Transmission/
 * Spying with a Laser
   * https://www.youtube.com/watch?v=1zGU_30l6eU
+* Pulse Width Modulation (PWM) Laser Communications Circuit / Video
+  * https://www.youtube.com/watch?v=CCAkpJ-jG6A
+
 
 
