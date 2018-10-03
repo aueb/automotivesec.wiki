@@ -17,5 +17,7 @@
    * https://scholarworks.uark.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1030&context=eleguht
 * Simple and Cheap Laser Digital Audio Transmission
   * https://www.instructables.com/id/Simple-and-Cheap-Laser-Digital-Audio-Transmission/
+* Spying with a Laser
+  * https://www.youtube.com/watch?v=1zGU_30l6eU
 
 
