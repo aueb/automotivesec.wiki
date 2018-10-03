@@ -8,3 +8,13 @@
 * Hanspach and Goetz On Covert Acoustical Mesh Networks in Air (2014) 
   * https://arxiv.org/abs/1406.1213
   * https://ieeexplore.ieee.org/document/7271400
+* Photodiode Amplifiers: Op Amp Solutions, Jerald Graeme, McGraw-Hill, 1995
+* Sound Camera: NYC Night Drive, Eric Archer, 2010 
+* The Photophone, Hack-a-Week, 2011 
+* PWM Laser Audio Transmitter, Tymkrs, 2011
+   * Tymkrs PWM Laser Audio Transmitter https://www.youtube.com/watch?v=wodnFD8pgwQ
+   * https://scholarworks.uark.edu/cgi/viewcontent.cgi?referer=https://www.google.com/&httpsredir=1&article=1030&context=eleguht
+* Simple and Cheap Laser Digital Audio Transmission
+  * https://www.instructables.com/id/Simple-and-Cheap-Laser-Digital-Audio-Transmission/
+
+
