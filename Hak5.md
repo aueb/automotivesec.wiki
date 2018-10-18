@@ -3,6 +3,9 @@
   * https://www.youtube.com/watch?v=F3bISk5t8cA
 * Hak5 1911 Hacking Keyless Entry Remotes
   * https://www.youtube.com/watch?v=LqmVaf2KHYA
+* Hak5 2109 Hardware Hacking with Samy Kamkar
+  * https://www.youtube.com/watch?v=kqaIL_XJjSI
+
 
 ## Samy Kamkar
 * his Youtube Channel https://www.youtube.com/channel/UC4m2G6T18_JcjwxwtwKJijw
