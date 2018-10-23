@@ -12,4 +12,9 @@
 
 ![](https://github.com/aueb/automotivesec/blob/master/sdr03_01.PNG)
 
+## Links
+* GRCon16 - Whole Packet Clock Recovery, Michael Ossmann
+  * https://www.youtube.com/watch?v=rQkBDMeODHc
+* Michael Ossmann: Simple RF Circuit Design
+  * https://www.youtube.com/watch?v=TnRn3Kn_aXg
 
