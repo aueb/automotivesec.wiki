@@ -15,6 +15,8 @@
 ## Links
 * GRCon16 - Whole Packet Clock Recovery, Michael Ossmann
   * https://www.youtube.com/watch?v=rQkBDMeODHc
+* GRCon16 - Low-Cost SDR Hardware, Mike Ossmann 
+  * https://www.youtube.com/watch?v=bneYDd6sXYg
 * Michael Ossmann: Simple RF Circuit Design
   * https://www.youtube.com/watch?v=TnRn3Kn_aXg
 
