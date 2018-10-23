@@ -6,7 +6,8 @@
 * SDR Tutorial https://greatscottgadgets.com/sdr/
 
 ## Lessons from SDR Tutorial
-
+### Lesson 1
+* Software Defined Radio with HackRF, Lesson 1: Welcome, https://www.youtube.com/watch?v=TZmHgIPBLDo
 ### Lesson 3 What is a dB
 * https://greatscottgadgets.com/sdr/3/
 
