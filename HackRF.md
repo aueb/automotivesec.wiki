@@ -20,6 +20,13 @@
 * https://greatscottgadgets.com/hackrf/
 * https://github.com/mossmann/hackrf/wiki
 
+## Software
+### hackrf_tools
+* [hackrf_tools](hackrf_tools)
+* sudo apt install hackrf
+* https://github.com/mossmann/hackrf/tree/master/host/hackrf-tools
+* https://github.com/mossmann/hackrf/wiki/Software-Support
+
 ## Links 
 * https://www.ccc-mannheim.de/wiki/HackRF
 * https://www.heise.de/make/meldung/Angetestet-SDR-Frontend-HackRF-2427624.html
