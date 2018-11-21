@@ -1,3 +1,5 @@
+## Links
+* https://shackspace.de/2018/06/12/events-asrg-meetup-13/
 ## News
 * Uptane https://github.com/uptane
 ## Tools
