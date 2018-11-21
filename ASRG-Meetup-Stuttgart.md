@@ -7,6 +7,7 @@
 ## Meetups
 * [ASRG-S 017]
 * [ASRG-S 016 Threat Intelligence in Automotive and IoT on 20.11.18](ASRG-S_016_Threat_Intelligence_in_Automotive_and_IoT_on-20.11.18) 
+* [ASRG-S WS 01 26.10.18 Key Hacking](ASRG-S_WS_01_26.10.18_Key-Hacking)
 * [ASRG-S 015]
 * [ASRG-S 014 Meeting: DefCon and Blackhat](ASRG-S_014_Meeting_DefCon_and_Blackhat)
 * [ASRG-S 013 Tools Defcon on 28.08.18](ASRG-S-013-Tools-Defcon-on-28.08.18) 
