@@ -13,7 +13,7 @@
 * [ASRG-S 012 Karamba on 03.07.18](ASRG-S-012-Karamba-on-03.07.18) 
 * [ASRG Meeting 10: Automotive Network Architecture](ASRG_Meeting_10_Automotive_Network_Architecture)
 * [ASRG-S 11 ASRG@Vector on 12.06.18](ASRG-S-11-ASRG-at-Vector-on-12.06.18) 
-* ASRG-S 09 Automotive EE Architecture and AutoISAC on 17.04.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/249739653/
+* [ASRG-S 09 Automotive EE Architecture and AutoISAC on 17.04.18](ASRG-S_09_Automotive_EE_Architecture_and_AutoISAC_on_17.04.18) 
 * ASRG-S 08 MACsec, Hardening the Automotive Ethernet Security https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/248219092/
 * ASRG-S 07 Analysis this... Security Analysis https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/247291071/
 * ASRG-S CTF Planning: The Birth on 06.02.18 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/247291649/
