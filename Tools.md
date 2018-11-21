@@ -23,7 +23,7 @@
 * [Baudline](Baudline)
 * [rfcat](rfcat)
 * [RFAnalyzer on Android](RFAnalyzer)
-* [GQRX](gqrx)
+* [Universal Radio Hacker](urh)
 ### Networktools
 * [Kismet](Kismet)
 * [Wireshark](Wireshark)
