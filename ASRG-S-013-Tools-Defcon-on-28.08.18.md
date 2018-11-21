@@ -1,5 +1,6 @@
 ## Links
 * https://shackspace.de/2018/06/12/events-asrg-meetup-13/
+* https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/251842248/
 ## News
 * Uptane https://github.com/uptane
 ## Tools
