@@ -23,6 +23,7 @@
 * [Baudline](Baudline)
 * [rfcat](rfcat)
 * [RFAnalyzer on Android](RFAnalyzer)
+* [GQRX](gqrx)
 ### Networktools
 * [Kismet](Kismet)
 * [Wireshark](Wireshark)
