@@ -1,5 +1,5 @@
 ## ASRG
-* [ASRG S 03 Tool Fitness on 17.10.17](ASRG-S-03-Tool-Fitness-on-17.10.17)
+* [ASRG Meetup Stuttgart](ASRG-Meetup-Stuttgart)
 
 ## Defcon
 * [Defcon 26](Defcon26)
