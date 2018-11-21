@@ -6,7 +6,7 @@
 
 ## Meetups
 * [ASRG-S 017]
-* [ASRG-S 016 Threat Intelligence in Automotive and IoT on 20.11.18] (ASRG-S 016 Threat Intelligence in Automotive and IoT on 20.11.18) 
+* [ASRG-S 016 Threat Intelligence in Automotive and IoT on 20.11.18](ASRG-S 016 Threat Intelligence in Automotive and IoT on 20.11.18) 
 * [ASRG-S 015]
 * [ASRG-S 014]
 * [ASRG-S 013 Tools Defcon on 28.08.18](ASRG-S-013-Tools-Defcon-on-28.08.18) 
