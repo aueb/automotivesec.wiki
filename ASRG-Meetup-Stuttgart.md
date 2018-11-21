@@ -11,7 +11,6 @@
 * [ASRG-S 014 Meeting: DefCon and Blackhat](ASRG-S_014_Meeting_DefCon_and_Blackhat)
 * [ASRG-S 013 Tools Defcon on 28.08.18](ASRG-S-013-Tools-Defcon-on-28.08.18) 
 * [ASRG-S 012 Karamba on 03.07.18](ASRG-S-012-Karamba-on-03.07.18) 
-* [ASRG Meeting 10: Automotive Network Architecture](ASRG_Meeting_10_Automotive_Network_Architecture)
 * [ASRG-S 11 ASRG@Vector on 12.06.18](ASRG-S-11-ASRG-at-Vector-on-12.06.18) 
 * [ASRG-S 09 Automotive EE Architecture and AutoISAC on 17.04.18](ASRG-S_09_Automotive_EE_Architecture_and_AutoISAC_on_17.04.18) 
 * ASRG-S 08 MACsec, Hardening the Automotive Ethernet Security https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/248219092/
