@@ -1,5 +1,6 @@
 ## ASRG
 * [ASRG Meetup Stuttgart](ASRG-Meetup-Stuttgart)
+* [ASRG Meetup Detroit](ASRG-Meetup-Detroit)
 
 ## Defcon
 * [Defcon 26](Defcon26)
