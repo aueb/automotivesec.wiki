@@ -8,6 +8,7 @@
 ## Softwaresupport
 * [Gqrx](http://gqrx.dk/supported-hardware#plutosdr)
 * [Gnuradio](Gnuradio) (https://wiki.analog.com/resources/tools-software/linux-software/gnuradio)
+* [SDR Angel](SDRAngel) https://github.com/f4exb/sdrangel/tree/dev/plugins/samplesink/plutosdroutput
 ## Tutorials
 * Stupid Pluto Tricks Real world things you can do with a PlutoSDR 
 https://www.youtube.com/watch?v=TO4XhnWogi4
