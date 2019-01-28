@@ -5,3 +5,5 @@
 ## GnuRadio Con 2018
 * https://www.rtl-sdr.com/talks-from-the-2018-gnu-radio-conference/
 * https://www.rtl-sdr.com/more-talks-from-gnuradio-con-2018/
+* [Gnuradio][Gnuradio) mit [UHD](UHD) GRCon18 - UHD for Pythonistas https://www.youtube.com/watch?v=Vk4GACPLqFQ
+
