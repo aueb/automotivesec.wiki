@@ -1,2 +1,7 @@
+## GnuRadio Con 2016
+* https://www.rtl-sdr.com/gnuradio-conference-2016-talks/
+## GnuRadio Con 2017
+* https://www.rtl-sdr.com/gr-con17-talks-gps-beamforming-with-rtl-sdrs-direction-finding-with-rtl-sdrs-on-android-and-much-more/
 ## GnuRadio Con 2018
+* https://www.rtl-sdr.com/talks-from-the-2018-gnu-radio-conference/
 * https://www.rtl-sdr.com/more-talks-from-gnuradio-con-2018/
