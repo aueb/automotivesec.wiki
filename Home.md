@@ -52,10 +52,7 @@ Welcome to the automotivesec wiki!
 * http://illmatics.com/carhacking.html
 
 ### [Keyless Entry](KeylessEntry)
-* Playing with the [HackRF](HackRF) - Keyfobs
-    * http://blog.kismetwireless.net/2013/08/playing-with-hackrf-keyfobs.html
-    * http://blog.kismetwireless.net/2013/08/hackrf-pt-2-gnuradio-companion-and.html
-### TPMS
+### [TPMS](TPMS)
 
 ## Standard Networks
 ### Wifi
@@ -65,12 +62,8 @@ Welcome to the automotivesec wiki!
   * https://latesthackingnews.com/2015/01/05/wifiphisher-new-method-hacking-wpawpa2-security/
 * New attack on WPA/WPA2 using PMKID 
   * https://hashcat.net/forum/thread-7717.html
-
-
 ### Bluetooth
-
 ### GSM
-
 ### GPS
 * Using a HackRF to Spoof GPS Navigation in Cars and Divert Drivers
    * https://www.rtl-sdr.com/using-a-hackrf-to-spoof-gps-navigation-in-cars-and-divert-drivers/
