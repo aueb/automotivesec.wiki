@@ -9,3 +9,7 @@
 ## C3Camp
 
 ## Easterhack 
+
+## CCC Ulm Chaosseminar
+* 201804 Fahrzeug Security
+  * https://ulm.ccc.de/ChaosSeminar/2018/04_Fahrzeug_Security
