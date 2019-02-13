@@ -5,6 +5,7 @@
 ## Defcon
 * [Defcon 26](Defcon26)
 ## CCC
+* [29c3 Privacy and the Car of the Future](29c3_Privacy_and_the_Car_of_the_Future)
 * [30c3 Script Your Car](30c3_Script_Your_Car)
 * [32c3 rad1o++ half a year later ](32c3_rad1o++_half_a_year_later)
 * [32c3 Vehicle2Vehicle Communication based on IEEE 802.11p](32c3_Vehicle2Vehicle_Communication_based_on_IEEE_802.11p)
