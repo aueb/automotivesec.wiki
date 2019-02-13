@@ -25,7 +25,8 @@
 * CCC Ulm Chaossseminar 
   * https://ulm.ccc.de/ChaosSeminar/Index
   * https://ulm.ccc.de/ChaosSeminar/2018/04_Fahrzeug_Security
-* [EH2108 CAN-Bus Fahren](EH18_CAN-Bus-Fahren)
+* [EH2018 CAN-Bus Fahren](EH18_CAN-Bus-Fahren)
+* [EMF18 Car Hacking - Back to the future 1970s style PartII](emfcamp16_Car_Hacking_Back_to_the_future-1970s_style)
 
 * [Gnuradio Conference](GnuradioConference)
 
