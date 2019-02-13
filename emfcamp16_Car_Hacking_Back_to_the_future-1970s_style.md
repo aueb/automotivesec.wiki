@@ -1,5 +1,5 @@
 # Car Hacking - Back to the future 1970’s style. 
-## Part 1
+## Part 1 @ EMFCAMP 2016
 
 * Dan Smith 
 
@@ -7,7 +7,7 @@ A brief overview of one hackers journey taking the best of modern automotive tec
 
 * https://media.ccc.de/v/emf2016-209-car-hacking-back-to-the-future-1970-s-style
 
-## Part 2
+## Part 2 @ EMFCAMP 2018
 
 * Dan Smith & Laura Hyatt
 
