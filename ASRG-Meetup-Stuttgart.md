@@ -5,6 +5,8 @@
 * LinkedIn https://www.linkedin.com/company/automotive-security-research-group/
 
 ## Meetups
+* [ASRG-S 019 Bosch @ Bosch](ASRG-019 Bosch_at_Bosch)
+* [ASRG-S 018]
 * [ASRG-S 017]
 * [ASRG-S 016 Threat Intelligence in Automotive and IoT on 20.11.18](ASRG-S_016_Threat_Intelligence_in_Automotive_and_IoT_on-20.11.18) 
 * [ASRG-S WS 01 26.10.18 Key Hacking](ASRG-S_WS_01_26.10.18_Key-Hacking)
