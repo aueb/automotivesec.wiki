@@ -10,6 +10,7 @@
 * [32c3 rad1o++ half a year later ](32c3_rad1o++_half_a_year_later)
 * [32c3 Vehicle2Vehicle Communication based on IEEE 802.11p](32c3_Vehicle2Vehicle_Communication_based_on_IEEE_802.11p)
 * [32c3 The exhaust emissions scandal](32c3_The_exhaust_emissions_scandal)
+* [33c3 Software Defined Emissions](33c3_Software_Defined_Emissions)
 ## Other
 ### 2013
 * [sigint13 Car immobilizer hacking](sigint13_Car-immobilizer-hacking)
