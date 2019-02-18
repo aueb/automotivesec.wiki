@@ -1,7 +1,11 @@
 ## Tools
-* [Flashlogic FLXCAN](Flashlogic_FLXCAN)
-* [ValueCan4-1](ValueCan4-1)
+* [CANalyze](CANalyze)
 * [CANalyzat0r](CANalyzat0r)
+* [CANUSB](CANUSB)
+* [Flashlogic FLXCAN](Flashlogic_FLXCAN)
+* [USB2CAN](USB2CAN)
+* [ValueCan4-1](ValueCan4-1)
+* [VehicleSpy](VehicleSpy) by Intrepid
 
 ## Links
 * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
