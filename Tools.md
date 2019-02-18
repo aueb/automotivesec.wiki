@@ -15,6 +15,7 @@
 * [CANalyzat0r](CANalyzat0r)
 * [USB2CAN](USB2CAN)
 * [VehicleSpy](VehicleSpy)
+* [CANUSB](CANUSB)
 
 ## Software
 ### Software Defined Radio
