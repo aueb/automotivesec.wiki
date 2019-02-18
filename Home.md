@@ -31,6 +31,7 @@ Welcome to the automotivesec wiki!
   * https://github.com/JonZeolla/Presentations
   * Cutting Through the Buzz: Machine Learning & Artificial Intelligence https://github.com/JonZeolla/Presentations/tree/master/2017-10-20_TRISS
   * https://github.com/JonZeolla/lab-AutomotiveSecurity
+* http://www.autosec.org/publications.html
 
 ## Standards
 * [SAE J2534](SAE-J2534)
