@@ -16,7 +16,7 @@
 * [Flashlogic FLXCAN](Flashlogic_FLXCAN)
 * [USB2CAN](USB2CAN)
 * [ValueCan4-1](ValueCan4-1)
-* [VehicleSpy](VehicleSpy)
+* [VehicleSpy](VehicleSpy) by Intrepid
 
 
 ## Software
