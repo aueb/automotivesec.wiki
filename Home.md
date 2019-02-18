@@ -42,6 +42,8 @@ Welcome to the automotivesec wiki!
 ## Capture the flag
 * [RHme](RHme)
 * [The Hague](The Hague)
+* https://nullcon.net/website/goa-2019/ctf.php
+
 ## Companies
 * [Hak5](Hak5)
 * [Greatscottgadgets](Greatscottgadgets) (Maker of [HackRF](HackRF))
