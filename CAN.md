@@ -39,7 +39,13 @@
 * https://en.wikipedia.org/wiki/On-board_diagnostics
 
 #### OBD2
+#### Fault Codes
+* http://wiki.ross-tech.com/wiki/index.php/Category:Fault_Codes
 
+#### Steering wheel angle
+* https://github.com/brendan-w/python-OBD/issues/40
+* http://wiki.ross-tech.com/wiki/index.php/VW_Golf_(1K)_Steering_Assist#Channel_009:_Steering_Angle_Sensor
+* https://mechanics.stackexchange.com/questions/17634/read-steering-angle-data-in-real-time
 
 ## Tools
 * [CANalyze](CANalyze)
