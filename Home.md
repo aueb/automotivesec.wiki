@@ -36,6 +36,7 @@ Welcome to the automotivesec wiki!
 ## Standards
 * [SAE J2534](SAE-J2534)
 * [CAN](CAN)
+* [LIN](LIN)
 
 ## Capture the flag
 * [RHme](RHme)
