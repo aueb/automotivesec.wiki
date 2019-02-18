@@ -10,12 +10,14 @@
 
 
 ### CAN Tools
-* [Flashlogic FLXCAN](Flashlogic_FLXCAN)
-* [ValueCan4-1](ValueCan4-1)
+* [CANalyze](CANalyze)
 * [CANalyzat0r](CANalyzat0r)
-* [USB2CAN](USB2CAN)
-* [VehicleSpy](VehicleSpy)
 * [CANUSB](CANUSB)
+* [Flashlogic FLXCAN](Flashlogic_FLXCAN)
+* [USB2CAN](USB2CAN)
+* [ValueCan4-1](ValueCan4-1)
+* [VehicleSpy](VehicleSpy)
+
 
 ## Software
 ### Software Defined Radio
