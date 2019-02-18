@@ -13,6 +13,9 @@
 * [Flashlogic FLXCAN](Flashlogic_FLXCAN)
 * [ValueCan4-1](ValueCan4-1)
 * [CANalyzat0r](CANalyzat0r)
+* [USB2CAN](USB2CAN)
+* [VehicleSpy](VehicleSpy)
+
 ## Software
 ### Software Defined Radio
 * [Gnuradio](Gnuradio)
