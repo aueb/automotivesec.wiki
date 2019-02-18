@@ -8,9 +8,8 @@
 * [BladeRF](BladeRF)
 * [RedPitaya](RedPitaya)
 
-
 ### CAN Tools
-* see [CAN-page](CAN) https://github.com/aueb/automotivesec/wiki/CAN/
+* see [CAN-page](CAN)
 
 ## Software
 ### Software Defined Radio
