@@ -1,3 +1,46 @@
+## Sources
+* https://de.wikipedia.org/wiki/Controller_Area_Network
+* https://en.wikipedia.org/wiki/CAN_bus
+* https://www.can-cia.org/can-knowledge/
+
+## Standards
+
+### ISO 11898
+* ISO 11898-1:2015 Road vehicles — Controller area network — Part 1: Data link layer and physical signalling
+* ISO 11898-2:2016 Road vehicles — Controller area network — Part 2: High-speed medium access unit
+* ISO 11898-3:2006 Road vehicles — Controller area network — Part 3: Low-speed, fault-tolerant, medium dependent interface
+* ISO 11898-4:2004 Road vehicles — Controller area network — Part 4: Time-triggered communication
+* ISO 11898-5:2007 Road vehicles — Controller area network — Part 5: High-speed medium access unit with low-power mode
+* ISO 11898-6:2013 Road vehicles — Controller area network — Part 6: High-speed medium access unit with selective wake-up functionality
+### SAE J2284
+* SAE J2284-1:2016 High Speed CAN for Vehicle Applications at 125 kbps
+* SAE J2284-2:2016 High Speed CAN for Vehicle Applications at 250 kbps
+* SAE J2284-3:2016 High Speed CAN for Vehicle Applications at 500 kbps
+* SAE J2284-4:2016 High Speed CAN for Vehicle Applications at 500 kbps with CAN FD Data at 2 Mbps
+* SAE J2284-5:2016 High Speed CAN for Vehicle Applications at 500 kbps with CAN FD Data at 5 Mbps
+
+### Higher Protocols
+* 1992: CiA 201 series (CAN Application Layer)
+* 1994: IEC 62026-3 (DeviceNet)
+* 1994: SAE J1939 series
+* 1994: EN 50325-4 (CANopen)
+   * https://www.can-cia.org/canopen/
+   * https://www.can-cia.org/services/canopen-vendor-id/
+* 1999: ISO 11992 series
+* 2000: IEC 61162-3 (NMEA 2000)
+* 2002: ISO 11783 series (Isobus)
+* 2004: ISO 15765 series (OBDII/ISO-TP)
+* 2007: Arinc 825/826
+
+#### Links
+* https://www.can-cia.org/can-knowledge/hlp/higher-layer-protocols/
+
+### On-board diagnostics
+* https://en.wikipedia.org/wiki/On-board_diagnostics
+
+#### OBD2
+
+
 ## Tools
 * [CANalyze](CANalyze)
 * [CANalyzat0r](CANalyzat0r)
