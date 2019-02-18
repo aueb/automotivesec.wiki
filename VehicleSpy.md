@@ -1,6 +1,9 @@
 
 
 ## Links
+* https://www.intrepidcs.com/support/support-resources/
+* https://github.com/intrepidcs
+
 * https://www.intrepidcs.com/learning-center/classes/
 * https://www.intrepidcs.com/learning-center/training-video-library/
 * https://support.intrepidcs.com/applicationnotes/
