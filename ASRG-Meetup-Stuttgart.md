@@ -5,6 +5,7 @@
 * LinkedIn https://www.linkedin.com/company/automotive-security-research-group/
 
 ## Meetups
+* [ASRG-S 020 Ethics and Privacy in Autonomous Driving @ Bosch](ASRG-020_ethics-and_privacy_at_Bosch)
 * [ASRG-S 019 Bosch @ Bosch](ASRG-019_Bosch_at_Bosch)
 * [ASRG-S 018]
 * [ASRG-S 017]
