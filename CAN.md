@@ -7,9 +7,7 @@
 ## Standards
 
 ### ISO 11898
-|||
-|---|---|---|
-|-|
+
 * ISO 11898-1:2015 Road vehicles — Controller area network — Part 1: Data link layer and physical signalling
 * ISO 11898-2:2016 Road vehicles — Controller area network — Part 2: High-speed medium access unit
 * ISO 11898-3:2006 Road vehicles — Controller area network — Part 3: Low-speed, fault-tolerant, medium dependent interface
@@ -30,6 +28,7 @@
 * 1994: EN 50325-4 (CANopen)
    * https://www.can-cia.org/canopen/
    * https://www.can-cia.org/services/canopen-vendor-id/
+   * https://www.csselectronics.com/screen/page/canopen-tutorial-simple-intro
 * 1999: ISO 11992 series
 * 2000: IEC 61162-3 (NMEA 2000)
 * 2002: ISO 11783 series (Isobus)
