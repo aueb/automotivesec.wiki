@@ -3,6 +3,7 @@
 * https://en.wikipedia.org/wiki/CAN_bus
 * https://www.can-cia.org/can-knowledge/
 * https://www.csselectronics.com/screen/page/simple-intro-to-can-bus
+* https://makezine.com/2016/04/08/car-hacking-tools-trade/ Excerpt from the Car Hackers Handbook (http://opengarages.org/handbook/)
 
 ## Standards
 
