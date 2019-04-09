@@ -5,5 +5,6 @@
 
 ## Links
 * https://greatscottgadgets.com/ubertoothone/
+* https://github.com/greatscottgadgets/ubertooth/wiki
 * CanSecWest 2011 -- Project Ubertooth, Building a Better Bluetooth Adapter
    * https://www.youtube.com/watch?v=K-7r7TB4ukI
