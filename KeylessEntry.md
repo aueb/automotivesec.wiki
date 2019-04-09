@@ -5,5 +5,7 @@
     * https://www.rtl-sdr.com/using-an-rtl-sdr-and-rpitx-to-unlock-a-car-with-a-replay-attack/
 * BRUTE FORCE UNLOCKING A CAR WITH A USRP SOFTWARE DEFINED RADIO
     * https://www.rtl-sdr.com/brute-force-unlocking-car-usrp-software-defined-radio/
+
+
 * #HITB2017AMS D2T2 - Chasing Cars: Keyless Entry System Attacks - Yingtao Zeng, Qing Yang and Jun Li
     * https://www.youtube.com/watch?v=rhm1TiFJc7s
