@@ -24,3 +24,7 @@
 * ASRG-S 05 Automotive Networks on 05.12.17 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/244922795/
 * ASRG-S 04 Automotive Networks on 07.11.17 https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/244746961/
 * [ASRG-S 03 Tool Fitness on 17.10.17](ASRG-S-03-Tool-Fitness-on-17.10.17) 
+
+## Workshops
+
+* [ASRG-S Workshop 03: Vehicle Spy with Intrepid on 30.03.19](ASRG-S_WS03_Vehicle-Spy_with_Intrepid_20190330)
