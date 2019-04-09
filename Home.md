@@ -47,6 +47,7 @@ Welcome to the automotivesec wiki!
 ## Companies
 * [Hak5](Hak5)
 * [Greatscottgadgets](Greatscottgadgets) (Maker of [HackRF](HackRF))
+* [Intrepedic](Intrepedic) (https://www.inrepedics.com)
 
 # Hacks
 ## Automotive
