@@ -1,7 +1,7 @@
 # Workshop 03: Vehicle Spy with Intrepid
 
 * https://www.meetup.com/de-DE/Automotive-Security-Research-Group-ASRG/events/259494562/
-* by Fábio Leite from Intrepid (https://www.intrepidcs.com/)
+* by Fábio Leite from [Intrepid](Intrepid) (https://www.intrepidcs.com/)
 
 ## Agenda
 - Intrepid Control Systems Introduction
