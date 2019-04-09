@@ -3,7 +3,9 @@
 * [ASRG Meetup Detroit](ASRG-Meetup-Detroit)
 
 ## Defcon
+* [Defcon 22](Defcon22)
 * [Defcon 26](Defcon26)
+
 ## CCC
 * [29c3 Privacy and the Car of the Future](29c3_Privacy_and_the_Car_of_the_Future)
 * [30c3 Script Your Car](30c3_Script_Your_Car)
