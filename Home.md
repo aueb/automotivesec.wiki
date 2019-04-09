@@ -48,6 +48,8 @@ Welcome to the automotivesec wiki!
 * [Hak5](Hak5)
 * [Greatscottgadgets](Greatscottgadgets) (Maker of [HackRF](HackRF))
 * [Intrepedic](Intrepedic) (https://www.inrepedics.com)
+* Vector
+* [Riscure](Riscure) (https://www.riscure.com/publications/)
 
 # Hacks
 ## Automotive
