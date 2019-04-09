@@ -3,7 +3,9 @@
 * [ASRG Meetup Detroit](ASRG-Meetup-Detroit)
 
 ## Defcon
+* [Defcon 19](Defcon19)
 * [Defcon 22](Defcon22)
+* [Defcon 23](Defcon23)
 * [Defcon 26](Defcon26)
 
 ## CCC
