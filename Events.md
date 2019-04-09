@@ -37,6 +37,9 @@
 
 * [Gnuradio Conference](GnuradioConference)
 
+### 2019
+* Troopers 2019 TR19: Automotive Penetration Testing with [Scapy](Scapy)
+  * https://www.youtube.com/watch?v=7D7uNqPWrXw
 
 
 
