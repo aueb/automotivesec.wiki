@@ -81,6 +81,8 @@ Welcome to the automotivesec wiki!
   * https://twitter.com/sparkfun/status/1025065578166452224?s=12
   * original Paper https://people.cs.vt.edu/gangwang/sec18-gps.pdf
 * https://www.darkreading.com/iot/gps-spoof-hits-geneva-motor-show/d/d-id/1334147?_mc=rss_x_drr_edt_aud_dr_x_x-rss-simple
+   * https://jalopnik.com/theres-something-very-weird-going-on-with-cars-gps-syst-1833138071
+
 
 
 ## Others
