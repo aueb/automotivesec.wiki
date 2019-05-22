@@ -34,6 +34,10 @@ Welcome to the automotivesec wiki!
 * http://www.autosec.org/publications.html
 * http://illmatics.com/carhacking.html
 
+## Websites
+* https://www.car-auto-repair.com/
+* https://derschrauberclub.de/
+
 ## Standards
 * [SAE J2534](SAE-J2534)
 * [CAN](CAN)
