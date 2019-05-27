@@ -26,6 +26,7 @@
 * Rubber Ducky
   * https://sarwiki.informatik.hu-berlin.de/USB:_Rubber_Ducky
   * https://forums.hak5.org/forum/56-usb-rubber-ducky/
+  * https://shop.hak5.org/products/usb-rubber-ducky-deluxe
 
 * LAN Turtle
   * https://forums.hak5.org/forum/88-lan-turtle/
