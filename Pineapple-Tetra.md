@@ -6,3 +6,5 @@
 * USB 2.0 Host and RJ45 Ethernet Ports
 * Made by [Hak5](Hak5)
 
+## Links
+* https://forums.hak5.org/forum/91-wifi-pineapple-tetra/
