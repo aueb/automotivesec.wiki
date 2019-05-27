@@ -15,6 +15,7 @@ Welcome to the automotivesec wiki!
 * [Defcon](Defcon)
 * [Usenix and related](Usenix)
 * [CCC and related](C3x)
+* [bsidesSTR](bsidesSTR)
 
 ## Repos TBD
 * https://github.com/ps1337/automotive-security-research
