@@ -9,6 +9,9 @@
 * [RedPitaya](RedPitaya)
 * [YARD Stick One](YARDStickOne)
 
+#### Links
+* https://forums.hak5.org/forum/81-sdr-software-defined-radio/
+
 ### CAN Tools
 * see [CAN-page](CAN)
 
