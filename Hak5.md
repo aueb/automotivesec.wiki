@@ -19,3 +19,16 @@
   * https://www.youtube.com/watch?v=zWsSu5NjZL4
 * OwnStar - hacking cars with OnStar to locate, unlock and remote start vehicles
   * https://www.youtube.com/watch?v=3olXUbS-prU
+
+## Tools
+* https://forums.hak5.org/
+
+* Rubber Ducky
+  * https://sarwiki.informatik.hu-berlin.de/USB:_Rubber_Ducky
+  * https://forums.hak5.org/forum/56-usb-rubber-ducky/
+
+* LAN Turtle
+  * https://forums.hak5.org/forum/88-lan-turtle/
+
+* Wifi Pineapple TETRA
+  * https://forums.hak5.org/forum/91-wifi-pineapple-tetra/
