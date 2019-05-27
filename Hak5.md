@@ -30,5 +30,5 @@
 * LAN Turtle
   * https://forums.hak5.org/forum/88-lan-turtle/
 
-* Wifi Pineapple TETRA
-  * https://forums.hak5.org/forum/91-wifi-pineapple-tetra/
+* [Wifi Pineapple TETRA](Pineapple-Tetra)
+ 
