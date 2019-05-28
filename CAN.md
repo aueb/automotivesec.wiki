@@ -5,8 +5,15 @@
 * https://www.csselectronics.com/screen/page/simple-intro-to-can-bus
 * https://makezine.com/2016/04/08/car-hacking-tools-trade/ Excerpt from the Car Hackers Handbook (http://opengarages.org/handbook/)
 * https://github.com/mortedamos/vehicle-hacking/wiki from [ASRG-D](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Detroit)
+* 
+* Work in Progress https://canb.us/
+   * https://www.canb.us/tutorials/Quick%20Start
+
+
 
 ## Standards
+* https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml
+   * Skoda https://pinoutguide.com/CarElectronics/skoda_obd2_diagnostic_pinout.shtml
 
 ### ISO 11898
 
@@ -63,6 +70,7 @@
 * [Easysync](Easysync)
 * [Ikalogic SP209 Logic Analyzer](Ikalogic_SP209_Logic_Analyzer)
 * [CANtact](CANtact)
+* canb.us and [Wireshark][Wireshark) https://canb.us/tutorials/Wireshark
 
 ## Links
 * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
