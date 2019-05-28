@@ -5,11 +5,15 @@
 * https://www.csselectronics.com/screen/page/simple-intro-to-can-bus
 * https://makezine.com/2016/04/08/car-hacking-tools-trade/ Excerpt from the Car Hackers Handbook (http://opengarages.org/handbook/)
 * https://github.com/mortedamos/vehicle-hacking/wiki from [ASRG-D](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Detroit)
-* 
+
+* https://www.cowfishstudios.com/blog/canned-pi-part1
 * Work in Progress https://canb.us/
    * https://www.canb.us/tutorials/Quick%20Start
+* http://obdtester.com/downloads
 
-
+## Basics
+* https://makezine.com/2016/04/08/car-hacking-tools-trade/
+* https://canb.us/tutorials/Tapping%20into%20a%20bus
 
 ## Standards
 * https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml
@@ -59,6 +63,12 @@
 * http://wiki.ross-tech.com/wiki/index.php/VW_Golf_(1K)_Steering_Assist#Channel_009:_Steering_Angle_Sensor
 * https://mechanics.stackexchange.com/questions/17634/read-steering-angle-data-in-real-time
 
+## Chips 
+### ELM327
+* https://area515.org/elm327-hacking/
+* alternative Firmware https://bitbucket.org/drbobbob/elm-lawicel/src/default/
+
+
 ## Tools
 * [CANalyze](CANalyze)
 * [CANalyzat0r](CANalyzat0r)
@@ -71,6 +81,7 @@
 * [Ikalogic SP209 Logic Analyzer](Ikalogic_SP209_Logic_Analyzer)
 * [CANtact](CANtact)
 * canb.us and [Wireshark](Wireshark) https://canb.us/tutorials/Wireshark
+* CANiBUS https://github.com/Hive13/CANiBUS/
 
 ## Links
 * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
