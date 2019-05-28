@@ -70,7 +70,7 @@
 * [Easysync](Easysync)
 * [Ikalogic SP209 Logic Analyzer](Ikalogic_SP209_Logic_Analyzer)
 * [CANtact](CANtact)
-* canb.us and [Wireshark][Wireshark) https://canb.us/tutorials/Wireshark
+* canb.us and [Wireshark](Wireshark) https://canb.us/tutorials/Wireshark
 
 ## Links
 * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
