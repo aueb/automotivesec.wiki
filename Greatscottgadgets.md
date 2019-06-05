@@ -2,6 +2,7 @@
 * [HackRF](HackRF)
 * [Ubertooth](Ubertooth)
 * [YARD Stick One](YARDStickOne)
+* [GreatFet](GreatFet)
 
 ## Ressources
 * SDR Tutorial https://greatscottgadgets.com/sdr/
