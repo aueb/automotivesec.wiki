@@ -14,6 +14,7 @@
 ## Basics
 * https://makezine.com/2016/04/08/car-hacking-tools-trade/
 * https://canb.us/tutorials/Tapping%20into%20a%20bus
+* When CAN CANT - Tim Brom and Mitchell Johnson (GRIMM) https://archive.org/details/youtube-oS-6xDc_pP4
 
 ## Standards
 * https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml
