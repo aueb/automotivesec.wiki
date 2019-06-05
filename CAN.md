@@ -83,6 +83,7 @@
 * [CANtact](CANtact)
 * canb.us and [Wireshark](Wireshark) https://canb.us/tutorials/Wireshark
 * CANiBUS https://github.com/Hive13/CANiBUS/
+* [Scapy](Scapy)
 
 ## Links
 * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
