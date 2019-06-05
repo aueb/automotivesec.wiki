@@ -1,4 +1,5 @@
-* TR19: Automotive Penetration Testing with Scapy, https://www.youtube.com/watch?v=7D7uNqPWrXw
+* TR19: Automotive Penetration Testing with Scapy, 
+   * https://www.youtube.com/watch?v=7D7uNqPWrXw
 * Scapy - Packet Manipulation & Sniffing https://www.youtube.com/watch?v=LvaII2PEwcQ
 * Create Packets from Scratch with Scapy [Tutorial] 
     * https://www.youtube.com/watch?v=yD8qrP8sCDs
