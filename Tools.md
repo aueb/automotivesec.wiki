@@ -16,9 +16,8 @@
 * see [CAN-page](CAN)
 
 ### Logic Analyzer
-#### Sigrok
-* https://opentechlab.org.uk/videos:001:notes
-* https://sigrok.org/
+* [Sigrok](Sigrok)
+
 
 ## Software
 ### Linux Distris
