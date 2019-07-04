@@ -15,6 +15,11 @@
 ### CAN Tools
 * see [CAN-page](CAN)
 
+### Logic Analyzer
+#### Sigrok
+* https://opentechlab.org.uk/videos:001:notes
+* https://sigrok.org/
+
 ## Software
 ### Linux Distris
 * [Kali Linux](KaliLinux)
