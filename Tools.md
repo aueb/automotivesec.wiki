@@ -16,6 +16,8 @@
 * see [CAN-page](CAN)
 
 ## Software
+### Linux Distris
+* [Kali Linux](KaliLinux)
 ### Software Defined Radio
 * [Gnuradio](Gnuradio)
 * [Gqrx](gqrx)
