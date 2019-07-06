@@ -13,6 +13,8 @@
 * https://forums.hak5.org/forum/81-sdr-software-defined-radio/
 
 ### CAN Tools
+* http://dangerousprototypes.com/docs/Logic_Sniffer_setup_on_Ubuntu
+* 
 * see [CAN-page](CAN)
 
 ### Logic Analyzer
