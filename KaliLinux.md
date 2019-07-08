@@ -14,14 +14,14 @@
 * https://www.kali4hacking.com/2019/04/Check-and-Enable-Monitor-Mode-Packet-Injection-in-Kali-Linux.html
 * https://forums.kali.org/showthread.php?26486-Enable-monitor-mode-in-Kali-Linux-2
 
-``
+`
 ifconfig wlan0 down 
 airmon-ng check kill
 iwconfig wlan0 mode monitor
 ifconfig wlan0 up 
 iwconfig 
 
-``
+`
 
 ## Tools
 ### sherlock 
