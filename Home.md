@@ -2,6 +2,13 @@ Welcome to the automotivesec wiki!
 
 # Ressources
 
+## News
+* AutoISAC
+
+### News on Twitter
+* ASRG https://twitter.com/AutoSecResGroup
+
+
 ## Organisations
 
 * [Car Hacking Village](Car-Hacking-Village)
