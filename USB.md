@@ -5,3 +5,4 @@
 * [GreatFET](GreatFET)
 * [Facedacer](Facedancer)
 * [GoodFET](GoodFET)
+* [Beagle USB12](BeagleUSB12)
