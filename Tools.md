@@ -20,6 +20,8 @@
 ### Logic Analyzer
 * [Sigrok](Sigrok)
 
+### USB
+* [USB](USB)
 
 ## Software
 ### Linux Distris
