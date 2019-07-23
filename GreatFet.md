@@ -1,5 +1,5 @@
 # GreatFET
-by [Great Scott Gadges](GreatScottGadges)
+by [Great Scott Gadgets](Greatscottgadgets)
 ## GreatScott gadges
 * https://greatscottgadgets.com/2019/05-08-greatfet-one-has-arrived/
 * https://greatscottgadgets.com/greatfet/one/
