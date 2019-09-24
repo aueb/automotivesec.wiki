@@ -5,10 +5,13 @@
    * official  325 MHz to 3800 MHz
    * inofficial 70 - 6000 MHz  56 MHz bandwith
 * at up to 61.44 Mega Samples per Second (MSPS) with a 20 MHz bandwidth
+
 ## Softwaresupport
 * [Gqrx](http://gqrx.dk/supported-hardware#plutosdr)
 * [Gnuradio](Gnuradio) (https://wiki.analog.com/resources/tools-software/linux-software/gnuradio)
-* [SDR Angel](SDRAngel) https://github.com/f4exb/sdrangel/tree/dev/plugins/samplesink/plutosdroutput
+* [SDR Angel](SDRAngel) (https://github.com/f4exb/sdrangel/tree/dev/plugins/samplesink/plutosdroutput)
+* [SDR Console V3](SDR_Console) (http://wwwsdr-radio.com)
+
 ## Tutorials
 * Stupid Pluto Tricks Real world things you can do with a PlutoSDR 
 https://www.youtube.com/watch?v=TO4XhnWogi4
@@ -28,3 +31,8 @@ https://www.youtube.com/watch?v=rMhMhz0pwD8
 * https://www.rtl-sdr.com/tag/plutosdr/
 * Forum (german) ADALM-Pluto SDR https://www.mikrocontroller.net/topic/433236
 * https://hackaday.com/2018/08/11/signal-generator-uses-fpga/
+
+## Ressources
+* Funkamateur 201910 S.956 ff Funkbetrieb über QO-100 mit dem Adalm Pluto als SDR-Transceiver von DG0OPK
+* Funkamateur 201812 S.1160 ff Experimente mit Lime-SDR und Adalm Pluto von DG0OPK
+
