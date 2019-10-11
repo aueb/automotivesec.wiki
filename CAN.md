@@ -75,6 +75,7 @@
 * [CANalyze](CANalyze)
 * [CANalyzat0r](CANalyzat0r)
 * [CANUSB](CANUSB)
+* [CANToolz](CANToolz)
 * [Flashlogic FLXCAN](Flashlogic_FLXCAN)
 * [USB2CAN](USB2CAN)
 * [ValueCan4-1](ValueCan4-1)
