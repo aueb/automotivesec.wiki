@@ -29,6 +29,7 @@
 
 ## Links 
 * https://www.ccc-mannheim.de/wiki/HackRF
+* https://www.ccc-mannheim.de/wiki/HackRf_for_Amateur_Radio
 * https://www.heise.de/make/meldung/Angetestet-SDR-Frontend-HackRF-2427624.html
 * https://www.heise.de/newsticker/meldung/HackRF-Open-Source-Funkmodul-mit-grosser-Frequenzspanne-1928543.html
 
