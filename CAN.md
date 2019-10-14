@@ -2,7 +2,6 @@
 * https://de.wikipedia.org/wiki/Controller_Area_Network
 * https://en.wikipedia.org/wiki/CAN_bus
 * https://www.can-cia.org/can-knowledge/
-* https://www.cowfishstudios.com/blog/canned-pi-part1
 * https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml
 * https://www.hackers-arise.com/single-post/2017/08/04/Automobile-Hacking-Part-1-The-CAN-Protocol
 * https://www.csselectronics.com/screen/page/simple-intro-to-can-bus
