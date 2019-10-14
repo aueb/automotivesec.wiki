@@ -12,7 +12,14 @@ by [Great Scott Gadgets](Greatscottgadgets)
 #### GoodFet
 * https://www.adafruit.com/product/1279
 * https://github.com/travisgoodspeed/goodfet
+* http://goodfet.sourceforge.net/
+* http://goodfet.sourceforge.net/tutorial/
 * https://hackaday.com/tag/goodfet/
+* CANadapter [goodthopter11] auf GoodFet Basis
+  * https://www.canb.us/
+  * http://goodfet.sourceforge.net/hardware/goodthopter11/
+  * http://goodfet.sourceforge.net/hardware/goodthopter12/
+
 
 ## Wiki
 * https://github.com/greatscottgadgets/greatfet/wiki
