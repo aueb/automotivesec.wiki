@@ -10,7 +10,9 @@ by [Great Scott Gadgets](Greatscottgadgets)
 * https://archive.org/details/GreatfetAPreviewShmoocon2016
 
 #### GoodFet
-
+* https://www.adafruit.com/product/1279
+* https://github.com/travisgoodspeed/goodfet
+* https://hackaday.com/tag/goodfet/
 
 ## Wiki
 * https://github.com/greatscottgadgets/greatfet/wiki
@@ -44,3 +46,5 @@ Quince is a GreatFET neighbor that serves as a Software Defined Radio (SDR) rece
 
 ### Facedancer
 * https://github.com/usb-tools/Facedancer
+* https://recon.cx/2012/schedule/events/237.en.html
+* 
