@@ -14,6 +14,12 @@
 
 ## Basics
 * https://makezine.com/2016/04/08/car-hacking-tools-trade/
+* Hackaday CAN Series
+  * https://hackaday.com/2013/10/21/can-hacking-introductions/
+  * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
+  * https://hackaday.com/2013/10/29/can-hacking-protocols/
+  * https://hackaday.com/2013/11/05/can-hacking-the-hardware/
+
 * https://canb.us/tutorials/Tapping%20into%20a%20bus
 * When CAN CANT - Tim Brom and Mitchell Johnson (GRIMM) https://archive.org/details/youtube-oS-6xDc_pP4
 
