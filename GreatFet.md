@@ -4,6 +4,7 @@ by [Great Scott Gadgets](Greatscottgadgets)
 * https://greatscottgadgets.com/2019/05-08-greatfet-one-has-arrived/
 * https://greatscottgadgets.com/greatfet/one/
 * https://github.com/greatscottgadgets/greatfet-hardware
+* https://hackaday.com/2019/07/02/hands-on-greatfet-is-an-embedded-tool-that-does-it-all/
 
 
 ### History
