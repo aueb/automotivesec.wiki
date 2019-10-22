@@ -9,3 +9,9 @@
 
 * #HITB2017AMS D2T2 - Chasing Cars: Keyless Entry System Attacks - Yingtao Zeng, Qing Yang and Jun Li
     * https://www.youtube.com/watch?v=rhm1TiFJc7s
+
+* Steal a Car With $22 in Tech, FCC Removes Price Caps, and Punycode is Full of Win - Threat Wire
+  * https://www.youtube.com/watch?v=G1NSfB6dBEE
+* Hacking Ford Key Fobs Pt. 1 - SDR Attacks with @TB69RR - Hak5 2523
+  * https://www.youtube.com/watch?v=k8rNQ3mBZQ4&t=7s
+
