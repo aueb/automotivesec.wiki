@@ -33,12 +33,18 @@ by [Great Scott Gadgets](Greatscottgadgets)
 * https://github.com/greatscottgadgets/greatfet/wiki/Crocus
 * Basis  http://goodfet.sourceforge.net/hardware/nhb12/
 
-
 ### Begonia IM_ME / Yard Stick
 * https://github.com/greatscottgadgets/greatfet/wiki/Begonia
 
-### Gladiolus
+### Gladiolus / Infrared Board
 * https://github.com/greatscottgadgets/greatfet/wiki/Gladiolus
+* https://hackaday.com/2017/01/16/shmoocon-2017-software-defined-radio-for-terahertz-frequencies/
+* TR17 - Exploring The Infrared World, Part 2 - Mike Ossmann, Dominic Spill
+  * https://www.youtube.com/watch?v=DnqMrS_JDVI
+* Exploring The Infrared World - Dominic Spill, Michael Ossmann
+  * https://www.youtube.com/watch?v=KXQonp4KNMo
+* Hackaday Superconference 2017 - Michael Ossmann & Dominic Spill
+  * https://www.youtube.com/watch?v=J2ggQaVpKAw
 
 
 ### Peony
@@ -56,3 +62,12 @@ Quince is a GreatFET neighbor that serves as a Software Defined Radio (SDR) rece
 * https://github.com/usb-tools/Facedancer
 * https://recon.cx/2012/schedule/events/237.en.html
 * 
+
+## Videos
+
+    GreatFET: Making GoodFET Great Again
+        https://www.youtube.com/watch?v=4NIoAnsuFOQ
+    Hacking Infrared with Mike Ossmann and the GreatFET One - Hak5 2522
+        https://www.youtube.com/watch?v=S3fHahvQCgM
+    Tracking Phones with Infrared and IRis - Hak5 2121
+        https://www.youtube.com/watch?v=Hh5Snb-AXxY
