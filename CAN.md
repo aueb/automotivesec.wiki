@@ -94,6 +94,7 @@
 * canb.us and [Wireshark](Wireshark) https://canb.us/tutorials/Wireshark
 * CANiBUS https://github.com/Hive13/CANiBUS/
 * [Scapy](Scapy)
+* [Seedstudio CAN-Bus Shield V2](Seedstudio_CAN_Bus-Shield)
 * [GreatFET](GreatFET)
 
 ## Links
