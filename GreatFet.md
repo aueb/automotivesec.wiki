@@ -6,6 +6,7 @@ by [Great Scott Gadgets](Greatscottgadgets)
 * https://github.com/greatscottgadgets/greatfet-hardware
 * https://hackaday.com/2019/07/02/hands-on-greatfet-is-an-embedded-tool-that-does-it-all/
 
+![](https://hackaday.com/wp-content/uploads/2019/06/GreatFET-pinout-sticker.jpg)
 
 ### History
 * https://archive.org/details/GreatfetAPreviewShmoocon2016
