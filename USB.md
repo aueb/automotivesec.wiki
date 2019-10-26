@@ -6,6 +6,6 @@
 
 ## Gadges
 * [GreatFET](GreatFET)
-* [Facedacer](Facedancer)
+* [Facedancer](Facedancer)
 * [GoodFET](GoodFET)
 * [Beagle USB12](BeagleUSB12)
