@@ -57,9 +57,14 @@ Peony is a Software-Defined Radio (SDR) neighbor featuring the AT86RF215IQ trans
 Quince is a GreatFET neighbor that serves as a Software Defined Radio (SDR) receiver for the 2.4 GHz band using a 1-bit sampling technique. It is intended specifically to enable all-channel Bluetooth monitoring, but it should support additional uses.
 * https://github.com/greatscottgadgets/greatfet/wiki/Quince
 
+### Foxglove
+ advanced level shifting and probing (support for +/- 12v would be awesome...)
+* https://github.com/greatfet-hardware/foxglove
 
+### Daffodil (Prototype Board)
+* https://github.com/greatfet-hardware/daffodil
 
-### Facedancer
+### Facedancer 
 * https://github.com/usb-tools/Facedancer
 * https://recon.cx/2012/schedule/events/237.en.html
 * 
