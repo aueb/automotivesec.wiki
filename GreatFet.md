@@ -5,8 +5,11 @@ by [Great Scott Gadgets](Greatscottgadgets)
 * https://greatscottgadgets.com/greatfet/one/
 * https://github.com/greatscottgadgets/greatfet-hardware
 * https://hackaday.com/2019/07/02/hands-on-greatfet-is-an-embedded-tool-that-does-it-all/
+### Pinning
 
 ![](https://hackaday.com/wp-content/uploads/2019/06/GreatFET-pinout-sticker.jpg)
+* http://gf.ktemkin.com/
+* 
 
 ### History
 * https://archive.org/details/GreatfetAPreviewShmoocon2016
@@ -29,6 +32,8 @@ by [Great Scott Gadgets](Greatscottgadgets)
 
 ## Neighbors / Heads
 * https://github.com/greatscottgadgets/greatfet/wiki/Neighbors
+* https://github.com/greatscottgadgets/greatfet/wiki/How-to-Design-a-Neighbor
+* https://github.com/greatfet-hardware 
 
 ### Crocus 2,4 GHz
 * https://github.com/greatscottgadgets/greatfet/wiki/Crocus
@@ -62,6 +67,7 @@ Quince is a GreatFET neighbor that serves as a Software Defined Radio (SDR) rece
 * https://github.com/greatfet-hardware/foxglove
 
 ### Daffodil (Prototype Board)
+![](https://greatscottgadgets.com/images/daffodil-prototype.jpeg)
 * https://github.com/greatfet-hardware/daffodil
 
 ### Facedancer 
