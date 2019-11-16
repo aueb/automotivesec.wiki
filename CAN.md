@@ -5,7 +5,8 @@
 * https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml
 * https://www.hackers-arise.com/single-post/2017/08/04/Automobile-Hacking-Part-1-The-CAN-Protocol
 * https://www.csselectronics.com/screen/page/simple-intro-to-can-bus
-* https://makezine.com/2016/04/08/car-hacking-tools-trade/ Excerpt from the Car Hackers Handbook (http://opengarages.org/handbook/)
+* https://makezine.com/2016/04/08/car-hacking-tools-trade/ 
+   * Excerpt from the Car Hackers Handbook (http://opengarages.org/handbook/)
 * https://github.com/mortedamos/vehicle-hacking/wiki from [ASRG-D](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Detroit)
 * Nissan MITM on CAN Bus @hardwear.io 2019 https://media.hardwear.io/electric-vehicle-can-man-in-the-middling/
 
