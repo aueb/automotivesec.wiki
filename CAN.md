@@ -8,7 +8,8 @@
 * https://makezine.com/2016/04/08/car-hacking-tools-trade/ 
    * Excerpt from the Car Hackers Handbook (http://opengarages.org/handbook/)
 * https://github.com/mortedamos/vehicle-hacking/wiki from [ASRG-D](https://github.com/aueb/automotivesec/wiki/ASRG-Meetup-Detroit)
-* Nissan MITM on CAN Bus @hardwear.io 2019 https://media.hardwear.io/electric-vehicle-can-man-in-the-middling/
+* Nissan MITM on CAN Bus @hardwear.io 2019 
+  * https://media.hardwear.io/electric-vehicle-can-man-in-the-middling/
 
 * https://www.cowfishstudios.com/blog/canned-pi-part1
 * Work in Progress https://canb.us/
