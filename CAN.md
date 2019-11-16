@@ -91,6 +91,7 @@
 * [Easysync](Easysync)
 * [Ikalogic SP209 Logic Analyzer](Ikalogic_SP209_Logic_Analyzer)
 * [CANtact](CANtact)
+* [CANutils](CANutils)
 * canb.us and [Wireshark](Wireshark) https://canb.us/tutorials/Wireshark
 * CANiBUS https://github.com/Hive13/CANiBUS/
 * [Scapy](Scapy)
