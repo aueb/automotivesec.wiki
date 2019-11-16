@@ -1,3 +1,4 @@
+* https://www.hackers-arise.com/post/2017/08/04/automobile-hacking-part-1-the-can-protocol
 * https://www.hackers-arise.com/post/2017/08/08/automobile-hacking-part-2-the-can-utils-or-socketcan
 
 1. Basic tools to display, record, generate and replay CAN traffic 
