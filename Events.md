@@ -7,6 +7,7 @@
 * [Defcon 22](Defcon22)
 * [Defcon 23](Defcon23)
 * [Defcon 26](Defcon26)
+* [Defcon 27](Defcon27)
 
 ## CCC
 * [29c3 Privacy and the Car of the Future](29c3_Privacy_and_the_Car_of_the_Future)
