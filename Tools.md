@@ -19,7 +19,8 @@
 ### [TPU](TPU)
 ### Logic Analyzer
 * [Sigrok](Sigrok)
-
+### WiFi
+* [Paxcounter](paxcounter)
 ### USB
 * [USB](USB)
 
