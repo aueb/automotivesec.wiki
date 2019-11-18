@@ -12,8 +12,6 @@
   * https://media.hardwear.io/electric-vehicle-can-man-in-the-middling/
 
 * https://www.cowfishstudios.com/blog/canned-pi-part1
-* Work in Progress https://canb.us/
-   * https://www.canb.us/tutorials/Quick%20Start
 * http://obdtester.com/downloads
 
 ## Basics
@@ -99,6 +97,7 @@
 * CANiBUS https://github.com/Hive13/CANiBUS/
 * [Scapy](Scapy)
 * [Seedstudio CAN-Bus Shield V2](Seedstudio_CAN_Bus-Shield)
+* [CANBus Triple](canbustriple)
 * [GreatFET](GreatFET)
 
 ## Links
