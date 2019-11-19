@@ -21,6 +21,7 @@
 * [Sigrok](Sigrok)
 ### WiFi
 * [Paxcounter](paxcounter)
+* [Pwnagotchi](Pwnagotchi)
 ### USB
 * [USB](USB)
 
