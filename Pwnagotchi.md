@@ -29,6 +29,6 @@ Once that’s finished, navigate to the root directory of the micro SD card (i.e
 ![](http://www.circuitbasics.com/wp-content/uploads/2016/05/Raspberry-Pi-Zero-Ethernet-Gadget-Using-Wordpad-to-Edit-the-config.txt-File-768x441.png)
 
 ### check on Linux
-(base) aueb@lu-work:~$ lsusb
+(base) xxx@xxx:~$ lsusb
 Bus 002 Device 036: ID 0525:a4a2 Netchip Technology, Inc. Linux-USB Ethernet/RNDIS Gadget
 
