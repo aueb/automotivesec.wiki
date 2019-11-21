@@ -27,3 +27,8 @@ Now open the cmdline.txt file with Notepad. Make sure “Word Wrap” is off to 
 Once that’s finished, navigate to the root directory of the micro SD card (i.e. boot(E:)) and open the file config.txt with Wordpad. Using Notepad to edit the file will make it hard to tell where the line breaks are, and this file uses line breaks to separate the commands. Scroll down to the bottom of the file and add dtoverlay=dwc2 to a new line:
 
 ![](http://www.circuitbasics.com/wp-content/uploads/2016/05/Raspberry-Pi-Zero-Ethernet-Gadget-Using-Wordpad-to-Edit-the-config.txt-File-768x441.png)
+
+### check on Linux
+(base) aueb@lu-work:~$ lsusb
+Bus 002 Device 036: ID 0525:a4a2 Netchip Technology, Inc. Linux-USB Ethernet/RNDIS Gadget
+
