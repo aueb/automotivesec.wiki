@@ -9,3 +9,6 @@
 ## Bettercap
 * https://www.bettercap.org/
 * https://github.com/bettercap/bettercap
+
+## Display
+* https://www.waveshare.com/wiki/2.7inch_e-Paper_HAT
