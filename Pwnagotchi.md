@@ -32,3 +32,4 @@ Once that’s finished, navigate to the root directory of the micro SD card (i.e
 (base) xxx@xxx:~$ lsusb
 Bus 002 Device 036: ID 0525:a4a2 Netchip Technology, Inc. Linux-USB Ethernet/RNDIS Gadget
 
+* http://www.linux-usb.org/usbnet/
