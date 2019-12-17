@@ -77,7 +77,9 @@
 ### ELM327
 * https://area515.org/elm327-hacking/
 * alternative Firmware https://bitbucket.org/drbobbob/elm-lawicel/src/default/
-
+### SN65HVD230
+* https://www.waveshare.com/product/SN65HVD230-CAN-Board.htm
+* https://www.waveshare.com/wiki/SN65HVD230_CAN_Board
 
 ## Tools
 * [CANalyze](CANalyze)
