@@ -2,6 +2,8 @@
 * https://de.wikipedia.org/wiki/Controller_Area_Network
 * https://en.wikipedia.org/wiki/CAN_bus
 * https://www.can-cia.org/can-knowledge/
+* Vector CAN Akademie 
+   * https://elearning.vector.com/index.php?&wbt_ls_seite_id=504216&root=376493&seite=vl_can_introduction_de
 * https://pinoutguide.com/CarElectronics/car_obd2_pinout.shtml
 * https://www.hackers-arise.com/single-post/2017/08/04/Automobile-Hacking-Part-1-The-CAN-Protocol
 * https://www.csselectronics.com/screen/page/simple-intro-to-can-bus
@@ -21,7 +23,8 @@
   * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
   * https://hackaday.com/2013/10/29/can-hacking-protocols/
   * https://hackaday.com/2013/11/05/can-hacking-the-hardware/
-
+* http://www.obd.wiki/can
+* Forum https://www.canhack.de/
 * https://canb.us/tutorials/Tapping%20into%20a%20bus
 * When CAN CANT - Tim Brom and Mitchell Johnson (GRIMM) https://archive.org/details/youtube-oS-6xDc_pP4
 
@@ -63,6 +66,9 @@
 * https://learn.sparkfun.com/tutorials/getting-started-with-obd-ii
 * https://learn.sparkfun.com/tutorials/can-bus-shield-hookup-guide
 * https://hackaday.com/2017/01/04/on-board-diagnostics/
+* https://www.mikrocontroller.net/articles/CAN
+* CAN Sniffing https://www.canhack.de/viewtopic.php?t=13#5111
+
 
 ### On-board diagnostics
 * https://en.wikipedia.org/wiki/On-board_diagnostics
@@ -92,6 +98,11 @@
 ### MCP2551
 * https://www.sparkfun.com/products/13262
 * 
+### NXP 
+* TJA1054A https://www.nxp.com/docs/en/data-sheet/TJA1054A.pdf
+* TJF1051High-speed CAN transceiver https://www.nxp.com/docs/en/data-sheet/TJF1051.pdf
+* K-Line Interface https://www.mouser.com/datasheet/2/302/MC33660-783676.pdf
+
 
 ## Tools
 * [CANalyze](CANalyze)
