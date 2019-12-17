@@ -87,6 +87,8 @@
 * https://hackaday.com/tag/sn65hvd230/
    * https://github.com/limiter121/esp32-obd2-emulator
 * https://forum.arduino.cc/index.php?topic=173216.0
+* https://www.mikrocontroller.net/part/SN65HVD230
+
 ### MCP2551
 * https://www.sparkfun.com/products/13262
 * 
