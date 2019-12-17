@@ -60,6 +60,9 @@
 
 #### Links
 * https://www.can-cia.org/can-knowledge/hlp/higher-layer-protocols/
+* https://learn.sparkfun.com/tutorials/getting-started-with-obd-ii
+* https://learn.sparkfun.com/tutorials/can-bus-shield-hookup-guide
+* https://hackaday.com/2017/01/04/on-board-diagnostics/
 
 ### On-board diagnostics
 * https://en.wikipedia.org/wiki/On-board_diagnostics
@@ -76,10 +79,17 @@
 ## Chips 
 ### ELM327
 * https://area515.org/elm327-hacking/
+* https://hackaday.com/2016/03/27/open-source-obd-ii-adapter/
 * alternative Firmware https://bitbucket.org/drbobbob/elm-lawicel/src/default/
 ### SN65HVD230
 * https://www.waveshare.com/product/SN65HVD230-CAN-Board.htm
 * https://www.waveshare.com/wiki/SN65HVD230_CAN_Board
+* https://hackaday.com/tag/sn65hvd230/
+   * https://github.com/limiter121/esp32-obd2-emulator
+* https://forum.arduino.cc/index.php?topic=173216.0
+### MCP2551
+* https://www.sparkfun.com/products/13262
+* 
 
 ## Tools
 * [CANalyze](CANalyze)
