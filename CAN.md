@@ -124,6 +124,8 @@
 * [Seedstudio CAN-Bus Shield V2](Seedstudio_CAN_Bus-Shield)
 * [CANBus Triple](canbustriple)
 * [GreatFET](GreatFET)
+* [EdiabasLib](EdiabasLib)
+
 
 ## Links
 * https://hackaday.com/2013/10/22/can-hacking-the-in-vehicle-network/
